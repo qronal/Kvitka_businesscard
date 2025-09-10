@@ -1,0 +1,319 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        
+        body {
+
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+            width: 100%;
+            position: relative;
+        }
+        
+        @media (max-width: 350px) {
+            .container {
+                padding: 0 20px;
+            }
+        }
+        
+        .header {
+            height: 200px;
+            position: relative;
+            overflow: hidden;
+            border-bottom-left-radius: 32px;
+            border-bottom-right-radius: 32px;
+            background: #000;
+        }
+        
+        @media (max-width: 425px) {
+            .header {
+                height: 160px;
+            }
+        }
+        
+        .header-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.6;
+        }
+        
+        .header-overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(0deg, rgba(0,0,0,.3), hsla(0,0%,100%,0) 25%);
+        }
+        
+        .copy-link {
+            position: absolute;
+            top: 20px;
+            left: 10px;
+            display: flex;
+            align-items: center;
+            color: white;
+            font-size: 14px;
+            padding: 8px 12px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 20px;
+            border: #fff;
+            gap: 5px;
+        }
+        
+        .content {
+
+            border-top-left-radius: 40px;
+            position: relative;
+            padding: 70px 20px 40px;
+            margin-top: -55px;
+        }
+        
+        .avatar {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            overflow: hidden;
+            z-index: 22;
+                border: 3px solid #fff;
+        }
+        
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .profile-info {
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 60px;
+        }
+        
+        .profile-name {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #000;
+        }
+        
+        .profile-tagline {
+            color: #8b8b8b;
+            font-size: 16px;
+            font-weight: 300;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .text {
+            font-size: 16px;
+            white-space: pre-line;
+            word-break: break-word;
+            text-align: center;
+            color: rgb(68, 127, 111);
+            margin-bottom: 20px;
+        }
+        
+        .heading {
+            font-size: 22px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .heading-light {
+            font-weight: 300;
+            color: rgb(84, 164, 143);
+        }
+        
+        .heading-bold {
+            font-weight: 700;
+            color: rgb(73, 139, 122);
+        }
+        
+        .button {
+            display: flex;
+            align-items: center;
+            background: rgb(34, 138, 123);
+            color: white;
+            border-radius: 30px;
+            height: 60px;
+            padding: 0 5px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            margin-bottom: 20px;
+        }
+        
+        .button:active {
+            transform: scale(0.98);
+        }
+        
+        .button-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60%;
+            border-right: 1px solid white;
+            flex-shrink: 0;
+        }
+        
+        .button-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            margin-right: 40px;
+            margin-left: 10px;
+            overflow: hidden;
+            text-align: left;
+        }
+        
+        .button-value {
+            font-size: 12px;
+            font-weight: 300;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        
+        .button-text {
+            font-weight: 500;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        
+        .contact-button {
+            display: flex;
+            align-items: center;
+            border-radius: 30px;
+            height: 60px;
+            padding: 0 5px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            margin-bottom: 20px;
+            text-decoration: none;
+        }
+        
+        .contact-button:active {
+            transform: scale(0.98);
+        }
+        
+        .phone-button {
+            background: rgb(73, 182, 90);
+            color: white;
+        }
+        
+        .whatsapp-button {
+            background: rgb(67, 216, 84);
+            color: white;
+        }
+        
+        .telegram-button {
+            background: rgb(0, 136, 204);
+            color: white;
+        }
+        
+        .website-button {
+            background: rgb(22, 166, 127);
+            color: white;
+        }
+        
+        .features-grid {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: center;
+        }
+        
+        .feature-card {
+            border: 1px solid #cfcece;
+            border-radius: 20px;
+            padding: 15px;
+            margin: 5px;
+            width: 100%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .feature-icon {
+            margin-bottom: 10px;
+            height: 44px;
+        }
+        
+        .feature-title {
+            font-weight: 700;
+            margin-bottom: 5px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .feature-description {
+            color: #8b8b8b;
+            font-size: 12px;
+            font-weight: 300;
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            margin: 0 50px 0 0;
+            gap: 180px;
+        }
+        
+        .action-button {
+            display: flex;
+            align-items: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #333;
+            font-size: 14px;
+        }
+        
+        .save-button span:first-child {
+            margin-right: 10px;
+        }
+        
+        @media (max-width: 375px) {
+            .save-button span:last-child {
+                display: none;
+            }
+            .save-button span:first-child {
+                margin-right: 0;
+            }
+        }
+
+        .qrclose {
+            display: none;
+        }
+        .qrcode {
+            display: none;
+            margin-top: 60px;
+            justify-content: center;
+        }
